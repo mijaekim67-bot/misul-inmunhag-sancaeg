@@ -5,3 +5,4 @@ pages_build_output_dir = "."
 [[d1_databases]]
 binding = "DB"
 database_name = "misul-inmunhag-sancaeg-db"
+database_id = "436a7139-388a-4931-82bc-7d3ab86f52f7"
