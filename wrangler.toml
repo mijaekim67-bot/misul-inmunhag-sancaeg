@@ -1,0 +1,7 @@
+name = "misul-inmunhag-sancaeg"
+compatibility_date = "2026-12-27"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "misul-inmunhag-sancaeg-db"
