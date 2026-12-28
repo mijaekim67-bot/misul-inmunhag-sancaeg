@@ -155,6 +155,33 @@ main>section:first-child{padding-top:52px}
   font-size:15.5px;color:var(--ink-soft)}
 .note strong{color:var(--ink)}
 
+/* humanitas poster gallery */
+.poster-head{margin:56px 0 8px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.poster-head h3{font-family:"Noto Serif KR",serif;font-size:24px;margin:0;line-height:1.35}
+.poster-head p{margin:0;color:var(--ink-soft);font-size:15px}
+.poster-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:22px}
+.poster-card{display:flex;flex-direction:column;background:var(--surface);
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  text-decoration:none;color:var(--ink);box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s}
+.poster-card:hover{transform:translateY(-3px);border-color:var(--celadon)}
+.poster-card:focus-visible{outline:2px solid var(--vermilion);outline-offset:3px}
+.poster-card img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top center;
+  display:block;background:var(--wash)}
+.poster-body{display:flex;flex-direction:column;gap:6px;padding:16px 16px 18px;flex:1}
+.poster-body time{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--vermilion);
+  font-variant-numeric:tabular-nums}
+.poster-body .poster-title{font-family:"Noto Serif KR",serif;font-size:16.5px;font-weight:700;
+  line-height:1.5}
+.poster-body .poster-go{margin-top:auto;padding-top:8px;font-size:13.5px;font-weight:700;color:var(--celadon)}
+.poster-more{margin-top:28px}
+@media (max-width:900px){ .poster-grid{grid-template-columns:repeat(2,1fr);gap:16px} }
+@media (max-width:420px){
+  .poster-grid{gap:12px}
+  .poster-body{padding:12px 12px 14px}
+  .poster-body .poster-title{font-size:15px}
+}
+
 /* writings */
 .writing{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:24px 6px;border-top:1px solid var(--line)}
 .writing:first-of-type{border-top:none;padding-top:6px}
@@ -560,6 +587,46 @@ footer a{color:var(--ink-soft);padding:6px 0;display:inline-block}
       </div>
       <div class="tags"><span class="tag">현장 강의</span><span class="tag">전시 연계</span></div>
     </article>
+
+    <div class="poster-head">
+      <h3>동탄후마니타스아카데미 강의 홍보</h3>
+      <p>그간 열어 온 강의 포스터입니다. 누르면 카페 원문이 새 창으로 열립니다.</p>
+    </div>
+    <div class="poster-grid">
+      <a class="poster-card" href="https://cafe.daum.net/hd-humanitas/FmP6/192" target="_blank" rel="noopener">
+        <img src="https://t1.daumcdn.net/cafeattach/1JC8q/939b723761e6b56e4866dcab8f1202734aec6cfb" alt="2023년 후마니타스 가을 특강 II 강의 홍보 포스터" loading="lazy">
+        <span class="poster-body"><time datetime="2023-10-10">2023.10.10</time><span class="poster-title">2023년 후마니타스 가을 특강 II</span><span class="poster-go">카페 원글 보기 ↗</span></span>
+      </a>
+      <a class="poster-card" href="https://cafe.daum.net/hd-humanitas/FmP6/191" target="_blank" rel="noopener">
+        <img src="https://t1.daumcdn.net/cafeattach/1JC8q/080991758034ff6e9d30f50cfa0755ae45fee465" alt="2023년 후마니타스 가을 특강 I 강의 홍보 포스터" loading="lazy">
+        <span class="poster-body"><time datetime="2023-09-08">2023.09.08</time><span class="poster-title">2023년 후마니타스 가을 특강 I</span><span class="poster-go">카페 원글 보기 ↗</span></span>
+      </a>
+      <a class="poster-card" href="https://cafe.daum.net/hd-humanitas/FmP6/190" target="_blank" rel="noopener">
+        <img src="https://t1.daumcdn.net/cafeattach/1JC8q/6c6f80135a4be11b94a2f373fb5db348a488b381" alt="아이와 엄마가 함께 미학과 마음 챙김 수업 홍보 포스터" loading="lazy">
+        <span class="poster-body"><time datetime="2022-01-25">2022.01.25</time><span class="poster-title">아이와 엄마가 함께 ‘미학과 마음 챙김’ 수업</span><span class="poster-go">카페 원글 보기 ↗</span></span>
+      </a>
+      <a class="poster-card" href="https://cafe.daum.net/hd-humanitas/FmP6/189" target="_blank" rel="noopener">
+        <img src="https://t1.daumcdn.net/cfile/cafe/99A2DB355DBB7B7629" alt="하우스렉쳐 겨울학기 미재와 떠나는 행복한 미술여행 홍보 포스터" loading="lazy">
+        <span class="poster-body"><time datetime="2019-11-01">2019.11.01</time><span class="poster-title">하우스렉쳐 겨울학기 미재와 떠나는 행복한 미술여행</span><span class="poster-go">카페 원글 보기 ↗</span></span>
+      </a>
+      <a class="poster-card" href="https://cafe.daum.net/hd-humanitas/FmP6/188" target="_blank" rel="noopener">
+        <img src="https://t1.daumcdn.net/cfile/cafe/9913A93C5D7649CF3B" alt="하우스렉쳐 미재와 떠나는 행복한 미술여행 3 가을학기 홍보 포스터" loading="lazy">
+        <span class="poster-body"><time datetime="2019-09-09">2019.09.09</time><span class="poster-title">하우스렉쳐 미재와 떠나는 행복한 미술여행 3 가을학기</span><span class="poster-go">카페 원글 보기 ↗</span></span>
+      </a>
+      <a class="poster-card" href="https://cafe.daum.net/hd-humanitas/FmP6/187" target="_blank" rel="noopener">
+        <img src="https://t1.daumcdn.net/cfile/cafe/991051485CF663F736" alt="하우스렉쳐 미재와 떠나는 행복한 미술여행 2 홍보 포스터" loading="lazy">
+        <span class="poster-body"><time datetime="2019-06-04">2019.06.04</time><span class="poster-title">하우스렉쳐 미재와 떠나는 행복한 미술여행 2</span><span class="poster-go">카페 원글 보기 ↗</span></span>
+      </a>
+      <a class="poster-card" href="https://cafe.daum.net/hd-humanitas/FmP6/185" target="_blank" rel="noopener">
+        <img src="https://t1.daumcdn.net/cfile/cafe/247F6745537A003003" alt="미재와 함께 명화로 읽는 그리스로마신화 강의 홍보 포스터" loading="lazy">
+        <span class="poster-body"><time datetime="2014-05-19">2014.05.19</time><span class="poster-title">미재와 함께 명화로 읽는 그리스로마신화</span><span class="poster-go">카페 원글 보기 ↗</span></span>
+      </a>
+      <a class="poster-card" href="https://cafe.daum.net/hd-humanitas/FmP6/175" target="_blank" rel="noopener">
+        <img src="https://t1.daumcdn.net/cfile/cafe/15321B3F50879B160D" alt="특별강좌 신영복 교수님 공부 가장 먼 여행 홍보 포스터" loading="lazy">
+        <span class="poster-body"><time datetime="2012-10-24">2012.10.24</time><span class="poster-title">특별강좌 신영복 교수님 ‘공부- 가장 먼 여행’</span><span class="poster-go">카페 원글 보기 ↗</span></span>
+      </a>
+    </div>
+    <p class="poster-more"><a class="btn btn-ghost" href="https://cafe.daum.net/hd-humanitas/FmP6" target="_blank" rel="noopener">카페에서 강의 기록 전체보기 ↗</a></p>
 
     <p class="note"><strong>강의 형식은 협의할 수 있습니다.</strong> 단회 특강, 연속 강좌, 전시 연계 현장 강의 등 기관과 모임의 성격에 맞춰 주제와 깊이를 조정합니다. 아래 연락 방법으로 희망 일정과 주제를 알려 주세요.</p>
   </section>
