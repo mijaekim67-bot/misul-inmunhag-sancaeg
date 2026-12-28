@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="미학자·예술 비평가 미재 김미재의 미술 인문학 산책. 소개, 강의 주제, 글, 영상, 연락 방법.">
+<meta name="description" content="미학자·예술 비평가 미재 김미재의 미술 인문학 산책. 영상, 뉴스따옴 신문 연재와 기사, 소개, 강의 주제, 글, 연락 방법.">
 <link rel="icon" href="data:,">
 <title>미술 인문학 산책 — 미재 김미재</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -193,6 +193,57 @@ main>section:first-child{padding-top:52px}
   .wide-grid>div:first-child{width:min(420px,100%);margin:0 auto}
 }
 
+
+/* newspaper serial */
+.serial-lead{margin:-8px 0 30px;color:var(--ink-soft);max-width:42em}
+.serial-lead strong{color:var(--ink);font-family:"Noto Serif KR",serif}
+.serial-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.serial-card{display:flex;flex-direction:column;background:var(--surface);
+  border:1px solid var(--line);border-radius:16px;padding:30px 30px 26px;box-shadow:var(--shadow)}
+.serial-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  font-size:13.5px;font-weight:700;letter-spacing:.06em;color:var(--vermilion);margin-bottom:16px}
+.serial-meta .ep{font-family:"Noto Serif KR",serif;font-size:22px;line-height:1;color:var(--celadon)}
+.serial-meta time{color:var(--ink-soft);font-weight:500;letter-spacing:0}
+.serial-card h3{font-family:"Noto Serif KR",serif;font-size:clamp(21px,2.6vw,25px);
+  line-height:1.45;margin:0 0 10px}
+.serial-card .sub{font-family:"Noto Serif KR",serif;color:var(--celadon-deep);
+  font-size:16px;line-height:1.65;margin:0 0 14px}
+.serial-card .summary{color:var(--ink-soft);font-size:15.5px;margin:0}
+.serial-card .card-foot{margin-top:auto;padding-top:24px}
+.serial-card .paper-tag{display:inline-block;font-size:12.5px;font-weight:500;
+  color:var(--celadon-deep);border:1px solid var(--line);background:var(--wash);
+  border-radius:999px;padding:4px 12px}
+.serial-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+  padding:11px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;
+  background:var(--celadon);color:#fff;transition:background .2s}
+.serial-link:hover{background:var(--celadon-deep)}
+@media (prefers-color-scheme: dark){ .serial-link{color:#0d1512} }
+
+/* newsttaom articles */
+.article-group{margin-top:40px}
+.article-group:first-of-type{margin-top:0}
+.article-group h3{font-family:"Noto Serif KR",serif;font-size:20px;margin:0 0 6px;
+  display:flex;align-items:baseline;gap:10px}
+.article-group h3 span{font-family:"Noto Sans KR",sans-serif;font-size:13.5px;
+  font-weight:700;color:var(--vermilion);letter-spacing:.08em}
+.article-list{list-style:none;margin:0;padding:0}
+.article-list li{border-top:1px solid var(--line)}
+.article-list a{display:grid;grid-template-columns:104px 1fr auto;gap:18px;align-items:baseline;
+  padding:17px 6px;text-decoration:none;color:var(--ink);min-height:56px}
+.article-list a:hover{background:var(--wash)}
+.article-list time{font-size:14px;color:var(--ink-soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.article-list .a-title{font-family:"Noto Serif KR",serif;font-size:17.5px;line-height:1.55;font-weight:600}
+.article-list .a-arrow{color:var(--vermilion);font-weight:700}
+.articles-more{margin-top:34px}
+@media (max-width:760px){
+  .serial-grid{grid-template-columns:1fr;gap:18px}
+  .serial-card{padding:24px 22px 22px}
+  .article-list a{grid-template-columns:1fr auto;gap:4px 14px;padding:15px 4px}
+  .article-list time{grid-column:1}
+  .article-list .a-title{grid-column:1;font-size:16.5px}
+  .article-list .a-arrow{grid-column:2;grid-row:1/3;align-self:center}
+}
+
 /* contact */
 .contact-panel{background:var(--panel);color:var(--panel-ink);border-radius:18px;
   padding:clamp(30px,6vw,56px);margin-bottom:76px}
@@ -229,12 +280,12 @@ footer a{color:var(--ink-soft);padding:6px 0;display:inline-block}
   .tags{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:flex-start}
   .writing{grid-template-columns:1fr;gap:6px}
   .contact-guide{grid-template-columns:1fr;gap:14px}
-  section{padding-top:56px}
+  section{padding-top:56px;scroll-margin-top:128px}
   .brand{font-size:15.5px;white-space:nowrap;gap:7px}
   .seal{width:27px;height:27px;font-size:11px}
-  .nav-in{gap:8px}
-  .nav-links{flex-wrap:nowrap;gap:0}
-  .nav-links a{padding:10px 5px;font-size:14px;white-space:nowrap}
+  .nav-in{gap:2px 8px;flex-wrap:wrap;padding:6px 0 2px}
+  .nav-links{flex-wrap:nowrap;gap:0;width:100%;justify-content:space-between}
+  .nav-links a{padding:8px 4px;font-size:14px;white-space:nowrap;min-height:42px}
 }
 </style>
 </head>
@@ -245,6 +296,8 @@ footer a{color:var(--ink-soft);padding:6px 0;display:inline-block}
     <a class="brand" href="#top"><span class="seal" aria-hidden="true">미재</span>미술 인문학 산책</a>
     <div class="nav-links">
       <a href="#videos">영상</a>
+      <a href="#serial">연재</a>
+      <a href="#articles">기사</a>
       <a href="#about">소개</a>
       <a href="#lectures">강의</a>
       <a href="#writings">글</a>
@@ -256,6 +309,8 @@ footer a{color:var(--ink-soft);padding:6px 0;display:inline-block}
 <nav class="float-nav" id="floatNav" aria-label="빠른 이동">
   <a class="to-top" href="#top" data-target="top" aria-label="맨 위로">↑</a>
   <a href="#videos" data-target="videos">영상</a>
+  <a href="#serial" data-target="serial">연재</a>
+  <a href="#articles" data-target="articles">기사</a>
   <a href="#about" data-target="about">소개</a>
   <a href="#lectures" data-target="lectures">강의</a>
   <a href="#writings" data-target="writings">글</a>
@@ -331,9 +386,64 @@ footer a{color:var(--ink-soft);padding:6px 0;display:inline-block}
     </div>
   </section>
 
-  <section id="about" aria-labelledby="about-title">
+  <section id="serial" aria-labelledby="serial-title">
     <div class="sec-head">
       <span class="no">二</span>
+      <h2 id="serial-title">신문 연재</h2>
+      <p>뉴스따옴 16면</p>
+    </div>
+    <p class="serial-lead"><strong>미재의 미술인문학산책 | 길 위에서 마음을 묻다</strong><br>
+    도시와 예술, 역사와 문화를 걸으며 인간과 삶을 성찰하는 연재입니다. 신문 지면에 실린 글을 이곳에 모아 둡니다.</p>
+    <div class="serial-grid">
+      <article class="serial-card">
+        <div class="serial-meta"><span class="ep">④</span> 뉴스따옴 16면 <time datetime="2026-12-01">2026년 12월 1일</time></div>
+        <h3>부다페스트 크리스마스</h3>
+        <p class="sub">성 이슈트반 광장에서 뉴가티역까지, 크리스마스의 따스함이 삶을 만나는 길</p>
+        <p class="summary">크리스마스 마켓의 불빛에서 출발해 무너진 돔을 다시 세운 성 이슈트반 대성당, 세월이 쌓인 게르보 카페, 에펠의 철골 아래 일상이 흐르는 뉴가티역까지 걸으며, 겨울의 빛과 낯선 이들이 나누는 연대를 묻는 글입니다.</p>
+        <div class="card-foot"><span class="paper-tag">신문 지면 연재</span></div>
+      </article>
+      <article class="serial-card">
+        <div class="serial-meta"><span class="ep">⑤</span> 뉴스따옴 16면 <time datetime="2027-01-01">2027년 1월 1일</time></div>
+        <h3>강은 도시를 가르고, 그림은 사람을 잇는다</h3>
+        <p class="sub">부다페스트의 도나우강과 부다성, 그리고 페네시 아돌프의 〈남매〉</p>
+        <p class="summary">도나우강 양안의 부다와 페스트, 파괴와 복원의 시간을 품은 부다성을 지나 헝가리 국립미술관에서 만난 페네시 아돌프의 〈남매〉 앞에 머뭅니다. 말없이 서로에게 기댄 두 아이의 모습에서 새해의 첫 아침, 사람을 잇는 조용한 연대를 읽는 글입니다.</p>
+        <div class="card-foot"><a class="serial-link" href="https://www.newsttaom.co.kr/news/articleView.html?idxno=247032" target="_blank" rel="noopener">온라인 원문 보기 ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="sec-head">
+      <span class="no">三</span>
+      <h2 id="articles-title">뉴스따옴 기사</h2>
+      <p>쓴 글 · 실린 기사</p>
+    </div>
+
+    <div class="article-group">
+      <h3>내가 쓴 글 <span>기고 · 기사</span></h3>
+      <ul class="article-list">
+        <li><a href="https://www.newsttaom.co.kr/news/articleView.html?idxno=230909" target="_blank" rel="noopener"><time datetime="2026-07-26">2026.07.26</time><span class="a-title">[기고] 길 위에서 마음을 묻다(1)</span><span class="a-arrow" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.newsttaom.co.kr/news/articleView.html?idxno=231053" target="_blank" rel="noopener"><time datetime="2026-07-27">2026.07.27</time><span class="a-title">[기고] 수원시립미술관《패트리샤 피치니니 : 킨쉽》전이 던지는 미학적 질문</span><span class="a-arrow" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.newsttaom.co.kr/news/articleView.html?idxno=233158" target="_blank" rel="noopener"><time datetime="2026-08-21">2026.08.21</time><span class="a-title">남송미술관, 특별기획전 《K-Art를 찾아서: 뿌리에서 세계로》 개막</span><span class="a-arrow" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.newsttaom.co.kr/news/articleView.html?idxno=235667" target="_blank" rel="noopener"><time datetime="2026-09-14">2026.09.14</time><span class="a-title">[기고] 바다 끝에 남은 고향, 돌아온 자의 마지막 노래</span><span class="a-arrow" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.newsttaom.co.kr/news/articleView.html?idxno=247032" target="_blank" rel="noopener"><time datetime="2026-12-23">2026.12.23</time><span class="a-title">[기고] 강은 도시를 가르고, 그림은 사람을 잇는다</span><span class="a-arrow" aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+
+    <div class="article-group">
+      <h3>나에 대한 기사 <span>현장 · 기획</span></h3>
+      <ul class="article-list">
+        <li><a href="https://www.newsttaom.co.kr/news/articleView.html?idxno=237871" target="_blank" rel="noopener"><time datetime="2026-10-09">2026.10.09</time><span class="a-title">[현장] 찰나의 물방울이 건네는 영원한 위로</span><span class="a-arrow" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.newsttaom.co.kr/news/articleView.html?idxno=237876" target="_blank" rel="noopener"><time datetime="2026-10-10">2026.10.10</time><span class="a-title">[미술계 기획기사] “세계적 거장의 공간, 지역의 숨결을 품다”</span><span class="a-arrow" aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+
+    <p class="articles-more"><a class="btn btn-ghost" href="https://www.newsttaom.co.kr/news/articleList.html?sc_area=A&amp;view_type=sm&amp;sc_word=%EA%B9%80%EB%AF%B8%EC%9E%AC" target="_blank" rel="noopener">뉴스따옴에서 ‘김미재’ 검색 전체보기 ↗</a></p>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="sec-head">
+      <span class="no">四</span>
       <h2 id="about-title">소개</h2>
       <p>미재 김미재</p>
     </div>
@@ -359,7 +469,7 @@ footer a{color:var(--ink-soft);padding:6px 0;display:inline-block}
 
   <section id="lectures" aria-labelledby="lectures-title">
     <div class="sec-head">
-      <span class="no">三</span>
+      <span class="no">五</span>
       <h2 id="lectures-title">강의</h2>
       <p>기관 · 대학 · 동호회 강좌 문의 환영</p>
     </div>
@@ -405,7 +515,7 @@ footer a{color:var(--ink-soft);padding:6px 0;display:inline-block}
 
   <section id="writings" aria-labelledby="writings-title">
     <div class="sec-head">
-      <span class="no">四</span>
+      <span class="no">六</span>
       <h2 id="writings-title">글</h2>
       <p>책 · 연재 · 평론</p>
     </div>
@@ -515,7 +625,7 @@ footer a{color:var(--ink-soft);padding:6px 0;display:inline-block}
           if (e.isIntersecting) { setActive(e.target.id); }
         });
       }, { rootMargin: '-38% 0px -55% 0px' });
-      ['top', 'videos', 'about', 'lectures', 'writings', 'contact'].forEach(function (id) {
+      ['top', 'videos', 'serial', 'articles', 'about', 'lectures', 'writings', 'contact'].forEach(function (id) {
         var el = document.getElementById(id);
         if (el) { io.observe(el); }
       });
